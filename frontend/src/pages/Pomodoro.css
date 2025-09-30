@@ -1,0 +1,14 @@
+.pomodoro-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.timer {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.controls button {
+  margin: 0 8px;
+}

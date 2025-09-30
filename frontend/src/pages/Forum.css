@@ -1,0 +1,16 @@
+.forum-question {
+  padding: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.forum-question h4 {
+  margin-bottom: 6px;
+}
+
+.forum-answer {
+  margin-left: 20px;
+  padding: 8px;
+  background: #f9fafb;
+  border-left: 3px solid #2563eb;
+  margin-bottom: 10px;
+}
